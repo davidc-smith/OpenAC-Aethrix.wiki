@@ -1,1 +1,9 @@
-Welcome to the OpenAC-Aethrix wiki!
+# Aethrix
+
+Aethrix is a suite of plugins for openac-rust, designed to automate parts of play and to bring quality of life improvements.
+
+## Aethrix Vision
+
+Vision finds the objects and people you're watching for, marks them in the world and on a HUD, and can shade the ground you can't walk on. Open it with `/vision`, or `/av` for short.
+
+- [Vision settings](Vision-Settings): every setting, its default and what it does.
